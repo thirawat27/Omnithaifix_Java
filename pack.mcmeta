@@ -1,0 +1,18 @@
+{
+  "pack": {
+    "pack_format": 4,
+    "supported_formats": {
+      "min_inclusive": 4,
+      "max_inclusive": 9999
+    },
+    "description": "OmniThai Fix By ModThaiSaiHaiLaewWay\nReadable Thai font and Thai language fixes"
+  },
+  "omnithai_fix": {
+    "name": "OmniThai Fix By ModThaiSaiHaiLaewWay",
+    "creator": "ModThaiSaiHaiLaewWay",
+    "mod_version": "1.0.0",
+    "java_version": "26.1.2",
+    "compatibility": "universal-java-resource-pack",
+    "font": "Noto Sans Thai SemiBold"
+  }
+}
